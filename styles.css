@@ -39,3 +39,14 @@
 @media(max-width:620px){.phone-frame{width:190px}}
 @media(prefers-reduced-motion:reduce){.gallery-arrow,.gallery-dot span{transition:none}}
 @media print{.gallery-controls{display:none}.phone-frame{width:150px}}
+
+/* 2026-12-28: 일을 나누는 기준을 소개 바로 아래에 두고 링크 묶음과 작은 글씨 크기를 정리 */
+.principles{margin:0 0 84px}.principles span{font-size:12px;font-weight:700;letter-spacing:0;color:var(--green)}.principles p{font-size:17px}
+.visual-threat{background:#e3e7e6}
+.visual-radar .project-gallery{background:#faf8f3}
+.project-links{display:flex;flex-wrap:wrap;gap:0 22px}.small-card .project-links{margin-top:auto}
+.visual-heading,.project-visual figcaption,.project-copy .eyebrow,.contribution>span,.tags span,.featured-project .metric>span,.status,.skills-card dt,.archive-links small,footer{font-size:12px}
+.project-copy .project-role,.contribution p,.section-heading>p,.fine,.text-link,.muted-link,summary{font-size:13px!important}
+.visual-heading{letter-spacing:.3px}.project p,.small-card p{font-size:14px}.profile-note{font-size:12px}.profile-bottom p{font-size:12px}
+@media(max-width:850px){.principles p{font-size:15px}.visual-heading{font-size:12px}}
+@media(max-width:620px){.principles{grid-template-columns:1fr;gap:16px;margin:0 0 56px;padding:20px 0}.principles>div{padding:0 22px;border-right:0}.principles span{font-size:12px}.principles p{font-size:15px;margin-top:3px}.principles br{display:none}.project-visual figcaption,footer{font-size:12px}}
