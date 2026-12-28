@@ -12,7 +12,7 @@
 - `styles.css`: 화면 폭에 맞춘 배치, 키보드 포커스, 인쇄 스타일. 색과 글자 크기는 맨 위 변수에서 바꿉니다.
 - `toc.js`: 스크롤 위치에 맞춰 목차에 지금 항목을 표시하는 기능.
 - `gallery.js`: 프로젝트 이미지를 넘겨 보는 기능.
-- `profile.png`: 프로필 사진. `profile.jpg`는 이전 사진입니다.
+- `profile-web.jpg`: 화면에 쓰는 프로필 사진. 원본 `profile.png`에서 용량만 줄였습니다. `profile.jpg`는 이전 사진입니다.
 - `og-image.png`: 링크를 공유할 때 보이는 이미지.
 - `assets/projects/`: 프로젝트 화면과 구성도. [이미지 출처](assets/projects/README.md)
 - `assets/fonts/`: 화면에 쓰는 글꼴 두 개와 [라이선스](assets/fonts/OFL.txt).
