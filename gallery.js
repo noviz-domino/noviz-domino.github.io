@@ -17,7 +17,9 @@ document.querySelectorAll('[data-gallery]').forEach((gallery) => {
   gallery.addEventListener('keydown', (event) => {
     if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
     event.preventDefault();
+    const fromSlide = event.target.closest('.gallery-slide');
     show(current + (event.key === 'ArrowRight' ? 1 : -1));
+    if (fromSlide) slides[current].focus({ preventScroll: true });
   });
   gallery.querySelector('.gallery-controls').hidden = false;
   show(0);
